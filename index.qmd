@@ -176,8 +176,8 @@ I turn messy health and environmental data into analysis, maps, and stories peop
     <a href="https://emmabranch.github.io/redcap-starter-kit/" target="_blank" rel="noopener" class="eb-proj-img" tabindex="-1" aria-hidden="true"><img src="images/cards/redcap-starter-kit.png" alt="" loading="lazy"></a>
     <div class="eb-proj-body">
       <h3><a href="https://emmabranch.github.io/redcap-starter-kit/" target="_blank" rel="noopener">REDCap starter kit<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-      <p>From REDCap project to quality-checked report, with dictionary-driven cleaning and six data quality checks.</p>
-      <p class="eb-proj-tools">R · REDCap · Quarto</p>
+      <p>A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights: who in BC has no regular health care provider.</p>
+      <p class="eb-proj-tools">R · REDCap · Quarto · Leaflet</p>
       <p class="eb-proj-links"><a href="https://emmabranch.github.io/redcap-starter-kit/" target="_blank" rel="noopener">Live site<span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://github.com/emmabranch/redcap-starter-kit" target="_blank" rel="noopener">Code<span class="visually-hidden"> (opens in a new tab)</span></a></p>
     </div>
   </article>
