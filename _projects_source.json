@@ -1,5 +1,13 @@
 [
  {
+  "live": "https://emmabranch.github.io/bc-sasquatch/",
+  "img": "bc-sasquatch.png",
+  "title": "Where would Sasquatch live?",
+  "blurb": "A species distribution model for Sasquatch reports in BC, used to show what observer bias does to a habitat map.",
+  "tools": "R · MaxEnt · Quarto · Leaflet",
+  "code": "https://github.com/emmabranch/bc-sasquatch"
+ },
+ {
   "live": "https://emmabranch.github.io/chronic-disease-sex-gaps/",
   "img": "chronic-disease-sex-gaps.png",
   "title": "Tipping the Scales",
