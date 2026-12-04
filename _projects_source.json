@@ -19,8 +19,8 @@
   "live": "https://emmabranch.github.io/redcap-starter-kit/",
   "img": "redcap-starter-kit.png",
   "title": "REDCap starter kit",
-  "blurb": "From REDCap project to quality-checked report, with dictionary-driven cleaning and six data quality checks.",
-  "tools": "R · REDCap · Quarto",
+  "blurb": "A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights: who in BC has no regular health care provider.",
+  "tools": "R · REDCap · Quarto · Leaflet",
   "code": "https://github.com/emmabranch/redcap-starter-kit"
  },
  {
