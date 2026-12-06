@@ -1,5 +1,13 @@
 [
  {
+  "live": "https://emmabranch.github.io/bc-bear-conflict/",
+  "img": "bc-bear-conflict.png",
+  "title": "Bears, berries, and bins",
+  "blurb": "Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire.",
+  "tools": "R · Quarto · plotly · Leaflet",
+  "code": "https://github.com/emmabranch/bc-bear-conflict"
+ },
+ {
   "live": "https://emmabranch.github.io/bc-sasquatch/",
   "img": "bc-sasquatch.png",
   "title": "Where would Sasquatch live?",
