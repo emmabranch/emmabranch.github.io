@@ -12,7 +12,7 @@ page-layout: full
 # Emma Branch. [Epidemiology, maps, and fish.]{.accent}
 
 ::: {.lede}
-I turn messy health and environmental data into analysis, maps, and stories people actually read. Fifteen portfolio projects so far, from REDCap pipelines to whale sightings.
+I turn messy health and environmental data into analysis, maps, and stories people actually read. Sixteen portfolio projects so far, from REDCap pipelines to whale sightings.
 :::
 
 [See the projects](#projects){.btn .btn-accent} [About me](#about-me){.btn .btn-ghost} [GitHub](https://github.com/emmabranch){.btn .btn-ghost}
@@ -52,7 +52,7 @@ I turn messy health and environmental data into analysis, maps, and stories peop
       <a class="eb-tile" href="https://emmabranch.github.io/bc-housing-indicators/" target="_blank" rel="noopener" aria-label="House (Housing): BC municipal housing indicators (opens in a new tab)"><img src="images/motifs/house.svg" alt=""><span class="eb-tlabel"><span class="m">House</span><span class="p">Housing</span></span></a>
       <a class="eb-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" target="_blank" rel="noopener" aria-label="Tree (Equity): climate resilience and equity in VCH communities (opens in a new tab)"><img src="images/motifs/tree.svg" alt=""><span class="eb-tlabel"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="eb-tile" href="https://emmabranch.github.io/chronic-disease-sex-gaps/" target="_blank" rel="noopener" aria-label="Scales (Sex gaps): Tipping the Scales, sex differences in recorded chronic disease across Canada (opens in a new tab)"><img src="images/motifs/scales.svg" alt=""><span class="eb-tlabel"><span class="m">Scales</span><span class="p">Sex gaps</span></span></a>
-      <span class="eb-tile eb-tile-empty" aria-hidden="true"><img src="images/motifs/fell.svg" alt=""><span class="eb-tlabel">Fell</span></span>
+      <a class="eb-tile" href="https://emmabranch.github.io/bc-cascadia-scenario/" target="_blank" rel="noopener" aria-label="Teacup (Cascadia): the Big One, block by block, a Cascadia earthquake scenario (opens in a new tab)"><img src="images/motifs/teacup.svg" alt=""><span class="eb-tlabel"><span class="m">Teacup</span><span class="p">Cascadia</span></span></a>
       <span class="eb-tile eb-tile-empty" aria-hidden="true"><img src="images/motifs/fell.svg" alt=""><span class="eb-tlabel">Fell</span></span>
       <span class="eb-tile eb-tile-empty" aria-hidden="true"><img src="images/motifs/fell.svg" alt=""><span class="eb-tlabel">Fell</span></span>
     </div>
@@ -154,6 +154,15 @@ I turn messy health and environmental data into analysis, maps, and stories peop
 
 ```{=html}
 <div class="eb-proj-grid column-page">
+  <article class="eb-proj">
+    <a href="https://emmabranch.github.io/bc-cascadia-scenario/" target="_blank" rel="noopener" class="eb-proj-img" tabindex="-1" aria-hidden="true"><img src="images/cards/bc-cascadia-scenario.png" alt="" loading="lazy"></a>
+    <div class="eb-proj-body">
+      <h3><a href="https://emmabranch.github.io/bc-cascadia-scenario/" target="_blank" rel="noopener">The Big One, Block by Block<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+      <p>Who lives where NRCan's Cascadia M9.0 earthquake scenario would do the most damage, for 5,584 neighbourhoods in southwest BC.</p>
+      <p class="eb-proj-tools">R · Quarto · Observable Plot · Leaflet</p>
+      <p class="eb-proj-links"><a href="https://emmabranch.github.io/bc-cascadia-scenario/" target="_blank" rel="noopener">Live site<span class="visually-hidden"> (opens in a new tab)</span></a> <a href="https://github.com/emmabranch/bc-cascadia-scenario" target="_blank" rel="noopener">Code<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+    </div>
+  </article>
   <article class="eb-proj">
     <a href="https://emmabranch.github.io/bc-bear-conflict/" target="_blank" rel="noopener" class="eb-proj-img" tabindex="-1" aria-hidden="true"><img src="images/cards/bc-bear-conflict.png" alt="" loading="lazy"></a>
     <div class="eb-proj-body">
