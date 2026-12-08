@@ -1,5 +1,13 @@
 [
  {
+  "live": "https://emmabranch.github.io/bc-white-christmas/",
+  "img": "bc-white-christmas.png",
+  "title": "Will it be a white Christmas?",
+  "blurb": "Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town.",
+  "tools": "R · Quarto · plotly · Leaflet",
+  "code": "https://github.com/emmabranch/bc-white-christmas"
+ },
+ {
   "live": "https://emmabranch.github.io/bc-cascadia-scenario/",
   "img": "bc-cascadia-scenario.png",
   "title": "The Big One, Block by Block",
