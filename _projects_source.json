@@ -4,7 +4,7 @@
   "img": "bc-white-christmas.png",
   "title": "Will it be a white Christmas?",
   "blurb": "Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town.",
-  "tools": "R · Quarto · plotly · Leaflet",
+  "tools": "R · Quarto · Plotly · Leaflet",
   "code": "https://github.com/emmabranch/bc-white-christmas"
  },
  {
@@ -20,7 +20,7 @@
   "img": "bc-bear-conflict.png",
   "title": "Bears, berries, and bins",
   "blurb": "Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire.",
-  "tools": "R · Quarto · plotly · Leaflet",
+  "tools": "R · Quarto · Plotly · Leaflet",
   "code": "https://github.com/emmabranch/bc-bear-conflict"
  },
  {
@@ -83,7 +83,7 @@
   "live": "https://emmabranch.github.io/bc-wildfire-bigquery/",
   "img": "bc-wildfire-bigquery.png",
   "title": "BC wildfire history",
-  "blurb": "76 fire seasons analysed with SQL and BigQuery GIS: not more fires, but far more area burned.",
+  "blurb": "76 fire seasons analyzed with SQL and BigQuery GIS: not more fires, but far more area burned.",
   "tools": "SQL · BigQuery GIS · R",
   "code": "https://github.com/emmabranch/bc-wildfire-bigquery"
  },
@@ -92,7 +92,7 @@
   "img": "vch-climate-equity-profile.png",
   "title": "VCH climate equity profile",
   "blurb": "Social vulnerability to heat and smoke, alongside green cover, with a briefing note.",
-  "tools": "R · leaflet · Quarto",
+  "tools": "R · Leaflet · Quarto",
   "code": "https://github.com/emmabranch/vch-climate-equity-profile"
  },
  {
@@ -100,14 +100,14 @@
   "img": "bc-salmon-explorer.png",
   "title": "BC Salmon Explorer",
   "blurb": "A Shiny app mapping 6,988 spawning streams, with Conservation Unit trends from mixed models.",
-  "tools": "R · Shiny · leaflet",
+  "tools": "R · Shiny · Leaflet",
   "code": "https://github.com/emmabranch/bc-salmon-explorer"
  },
  {
   "live": "https://emmabranch.github.io/bike-recall-surveillance/",
   "img": "bike-recall-surveillance.png",
   "title": "Bike recall surveillance",
-  "blurb": "508 bicycle, e-bike, and component recalls in the US and Canada, read like surveillance data.",
+  "blurb": "503 bicycle, e-bike, and component recall events in the US and Canada, read like surveillance data.",
   "tools": "R · Quarto · Observable JS",
   "code": "https://github.com/emmabranch/bike-recall-surveillance"
  },
@@ -115,7 +115,7 @@
   "live": "https://emmabranch.github.io/gravel-geometry/",
   "img": "gravel-geometry.png",
   "title": "Gravel geometry explorer",
-  "blurb": "24 gravel bikes compared and drawn to scale, with a rider overlay, a geometry builder, and five epi studies.",
+  "blurb": "25 gravel bikes compared and drawn to scale, with a rider overlay, a geometry builder, and five epi studies.",
   "tools": "R · Quarto · Observable JS",
   "code": "https://github.com/emmabranch/gravel-geometry"
  },
@@ -132,7 +132,7 @@
   "img": "scotland-seas-indicators.png",
   "title": "State of Scotland's Seas",
   "blurb": "An independent indicator report card: seabirds after avian flu, seals, salmon, sea temperature, and protected areas.",
-  "tools": "R · Quarto · leaflet · Observable JS",
+  "tools": "R · Quarto · Leaflet · Observable JS",
   "code": "https://github.com/emmabranch/scotland-seas-indicators"
  }
 ]
