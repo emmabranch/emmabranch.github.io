@@ -3,6 +3,7 @@ project:
   output-dir: docs
   render:
     - index.qmd
+    - detection-bias.qmd
   resources:
     - .nojekyll
     - images/
@@ -19,6 +20,8 @@ website:
         text: Projects
       - href: "index.qmd#about-me"
         text: About me
+      - href: detection-bias.qmd
+        text: Writing
     right:
       - icon: github
         href: https://github.com/emmabranch

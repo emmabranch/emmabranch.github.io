@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "detection-bias.html",
+    "href": "detection-bias.html",
+    "title": "Detection bias, three ways",
+    "section": "",
+    "text": "Three of my portfolio projects look unrelated. One maps where Sasquatch would live, one follows black bear conflict calls in BC, and one tracks bicycle recalls in Canada and the United States. Underneath, they have the same kind of data: counts of things that someone noticed and chose to report.\nIn epidemiology this is called passive surveillance. A notifiable disease system does not count every infection. It counts the cases where someone felt unwell, saw a clinician, was tested, and had the result reported. Every one of those steps can vary between places and over time, and a change in any of them changes the count without any change in the disease. That is detection bias, or ascertainment bias.\nEach project shows a different side of it."
+  },
+  {
+    "objectID": "detection-bias.html#where-people-report-sasquatch-at-the-border",
+    "href": "detection-bias.html#where-people-report-sasquatch-at-the-border",
+    "title": "Detection bias, three ways",
+    "section": "1. Where people report: Sasquatch at the border",
+    "text": "1. Where people report: Sasquatch at the border\nThe Sasquatch project uses reports collected by a volunteer organization. To compare regions fairly, I divided report counts by a measure of how much people look: the number of grid cells where anyone has recorded a wild mammal on GBIF, mostly through iNaturalist.\nEven after that adjustment, reports were 13.0 times as common in Washington as in British Columbia (rate ratio 13.0, 95% CI 10.3 to 16.3), and 3.9 times as common in Oregon (95% CI 3.1 to 5.1). The climate and the habitat models change gradually across the border. The reporting rate changes sharply.\nThe lesson is that adjusting for sampling effort (where people look) does not adjust for reporting propensity (whether people who see something report it, and to whom). A model trained only on Washington and Oregon reports transferred poorly to BC (AUC 0.60), so the BC map depends on BC’s own reports."
+  },
+  {
+    "objectID": "detection-bias.html#what-gets-counted-a-definition-change-for-bears",
+    "href": "detection-bias.html#what-gets-counted-a-definition-change-for-bears",
+    "title": "Detection bias, three ways",
+    "section": "2. What gets counted: a definition change for bears",
+    "text": "2. What gets counted: a definition change for bears\nThe bear conflict project uses calls to the provincial Report All Poachers and Polluters line and the outcomes recorded by conservation officers. Calls are reports: they rise and fall with how often people see bears and how easy it is to call, not only with how often bears get into conflict.\nThe outcome tables also changed their definitions. Until 2024 they reported bears “destroyed”. From 2025 they separate bears “dispatched” for public safety from bears “euthanized” for welfare reasons. It is not documented whether the old category included welfare kills, so I compared the 2025 rate with the 2012 to 2024 rate both ways, as a sensitivity analysis:\n\nCounting dispatched and euthanized together: rate ratio 0.84 (95% CI 0.74 to 0.97).\nCounting dispatched only: rate ratio 0.71 (95% CI 0.61 to 0.83).\n\nThe conclusion (lower in 2025) holds under both assumptions, but the size of the drop depends on a definition, not on bears. This is the same problem as a change in a case definition partway through a disease series."
+  },
+  {
+    "objectID": "detection-bias.html#who-decides-to-report-bike-recalls-with-no-denominator",
+    "href": "detection-bias.html#who-decides-to-report-bike-recalls-with-no-denominator",
+    "title": "Detection bias, three ways",
+    "section": "3. Who decides to report: bike recalls with no denominator",
+    "text": "3. Who decides to report: bike recalls with no denominator\nThe bike recall project counts recall notices. A recall is negotiated between a company and a regulator, so the count depends on how carefully firms monitor complaints, where regulators spend their time, and whether a seller cooperates at all. A brand with several recalls may simply be one that acts quickly, which is why the site never ranks companies.\nThere is also no denominator. Bike sales, the number of models on the market, and distance ridden all changed over the period, and none are measured. A rise in e-bike recalls is at least partly a rise in e-bikes. Rules change too: a new safety standard tends to raise recall counts at first, as non-compliant products are found. So the counts describe regulatory activity, not risk per bike."
+  },
+  {
+    "objectID": "detection-bias.html#what-i-do-about-it",
+    "href": "detection-bias.html#what-i-do-about-it",
+    "title": "Detection bias, three ways",
+    "section": "What I do about it",
+    "text": "What I do about it\nThe same habits apply in all three projects, and in any surveillance work:\n\nSay what the count is. Reports, calls, and notices, not sightings, conflicts, or defects. The plain-language wording on each site follows from this.\nFind a denominator for effort where one exists, and say so plainly where one does not.\nRun sensitivity analyses on definitions. When a category changes, show the result under each reasonable reading.\nCompare like with like. Before comparing places or years, check that the reporting system was the same in both.\nDo not rank reporters. A unit with more reports may be the one paying more attention.\n\nNone of this makes the data less useful. It makes clear which questions the data can answer."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Emma Branch. Epidemiology, maps, and fish.",
