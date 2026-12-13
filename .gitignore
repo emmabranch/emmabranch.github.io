@@ -5,3 +5,6 @@
 
 # Word drafts for editing; the published version is the .qmd
 drafts/
+
+# Local copy of the monthly build check output
+_check/
