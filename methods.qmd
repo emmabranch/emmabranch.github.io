@@ -1,0 +1,130 @@
+---
+title: "Methods index"
+subtitle: "The main methods used across the portfolio, with links to where each one is applied."
+pagetitle: "Methods index | Emma Branch"
+title-prefix: ""
+date: 2026-12-13
+date-format: "D MMMM YYYY"
+date-modified: last-modified
+---
+
+Each project uses methods from epidemiology, applied to whatever data it has. This page lists them by family, with a short note on what each one answers and links to the pages where it is used. For why reported counts need care, see the essay [Detection bias, three ways](detection-bias.qmd).
+
+## Rates and comparisons
+
+**Age-standardized rates, rate ratios, and rate differences.** Compare groups with different age structures, in relative and absolute terms.
+[Tipping the Scales](https://emmabranch.github.io/chronic-disease-sex-gaps/deep-dive.html)
+
+**Rate ratios with 95% confidence intervals.** How many times as common something is in one group as in another.
+[Sasquatch](https://emmabranch.github.io/bc-sasquatch/observer-bias.html) ·
+[Bears](https://emmabranch.github.io/bc-bear-conflict/outcomes.html) ·
+[Cascadia](https://emmabranch.github.io/bc-cascadia-scenario/findings.html) ·
+[Ontario claims](https://emmabranch.github.io/ontario-claims-caribou/analysis.html) ·
+[White Christmas](https://emmabranch.github.io/bc-white-christmas/methods.html) ·
+[Housing](https://emmabranch.github.io/bc-housing-indicators/)
+
+**Wilson score intervals.** Confidence intervals for proportions that behave well with small samples and values near 0% or 100%.
+[White Christmas](https://emmabranch.github.io/bc-white-christmas/methods.html) ·
+[Bike recalls](https://emmabranch.github.io/bike-recall-surveillance/methods.html)
+
+**Survey analysis with bootstrap weights, and logistic regression.** Population estimates and adjusted odds ratios from a complex survey, using Statistics Canada's bootstrap weights.
+[REDCap starter kit](https://emmabranch.github.io/redcap-starter-kit/report/)
+
+## Counts and trends
+
+**Negative binomial regression.** Trends in counts that vary more from year to year than a Poisson model allows.
+[Wildfire](https://emmabranch.github.io/bc-wildfire-bigquery/analysis.html) ·
+[Bears](https://emmabranch.github.io/bc-bear-conflict/methods.html) ·
+[Bike recalls](https://emmabranch.github.io/bike-recall-surveillance/methods.html)
+
+**Quasi-Poisson and Poisson regression with offsets.** Rates adjusted for several factors at once, with robust or cluster-robust standard errors.
+[Cascadia](https://emmabranch.github.io/bc-cascadia-scenario/methods.html) ·
+[Ontario claims](https://emmabranch.github.io/ontario-claims-caribou/analysis.html) ·
+[White Christmas](https://emmabranch.github.io/bc-white-christmas/methods.html)
+
+**Log-linear trends with Newey-West standard errors.** Trends in a skewed yearly measure, allowing for autocorrelation between neighbouring years.
+[Wildfire](https://emmabranch.github.io/bc-wildfire-bigquery/analysis.html)
+
+**Observed against expected (excess).** Each year compared with what the trend and season predict, as in excess mortality analyses.
+[Bears](https://emmabranch.github.io/bc-bear-conflict/trends.html) ·
+[Wildfire](https://emmabranch.github.io/bc-wildfire-bigquery/analysis.html)
+
+## Surveillance and signals
+
+**Funnel plots with control limits.** Which areas differ from the provincial rate by more than chance, allowing for their size.
+[Housing](https://emmabranch.github.io/bc-housing-indicators/)
+
+**CUSUM charts.** Early warning from small excesses that persist, applied to marine heatwaves.
+[Lightstation sea temperatures](https://emmabranch.github.io/bc-lightstation-qc/epidemiology.html)
+
+**Historical baseline thresholds.** Watch and signal flags when a year's count exceeds what the previous five years predict.
+[Bike recalls](https://emmabranch.github.io/bike-recall-surveillance/signals.html)
+
+**Passive surveillance and reporting bias.** Reading reports as reports: effort, reporting propensity, and changing definitions.
+[Sasquatch](https://emmabranch.github.io/bc-sasquatch/observer-bias.html) ·
+[Bears](https://emmabranch.github.io/bc-bear-conflict/about.html) ·
+[Bike recalls](https://emmabranch.github.io/bike-recall-surveillance/caveats.html) ·
+[Salish Sea whales](https://emmabranch.github.io/salish-sea-whales/)
+
+## Time to event
+
+**Kaplan-Meier curves and Cox proportional hazards models.** How long something lasts, and whether that differs between groups.
+[Ontario claims](https://emmabranch.github.io/ontario-claims-caribou/analysis.html) ·
+[Fish stock status](https://emmabranch.github.io/bc-fish-stock-status/analysis.html)
+
+## Spatial analysis
+
+**Species distribution modelling (MaxEnt).** Presence-only models with a target-group background to allow for sampling effort, tuned on spatially held-out blocks.
+[Sasquatch](https://emmabranch.github.io/bc-sasquatch/methods.html)
+
+**Niche overlap (Schoener's D).** How similar two species' climate niches are.
+[Sasquatch](https://emmabranch.github.io/bc-sasquatch/sasquatch-or-bear.html)
+
+**Spatial autocorrelation and hot spots (global and local Moran's I).** Whether high values cluster, and where.
+[VCH climate equity](https://emmabranch.github.io/vch-climate-equity-profile/robustness.html) ·
+[Cascadia](https://emmabranch.github.io/bc-cascadia-scenario/methods.html)
+
+**Concentration index and cluster bootstrap.** How unevenly a burden falls across deprivation, with uncertainty that respects small-area clustering.
+[Cascadia](https://emmabranch.github.io/bc-cascadia-scenario/methods.html)
+
+**GIS in SQL.** Spatial joins and distance buffers run in Google BigQuery.
+[Wildfire](https://emmabranch.github.io/bc-wildfire-bigquery/methods.html)
+
+## Measurement and data quality
+
+**Case definitions and classification validation.** Positive and negative predictive value and kappa, against hand-labelled records with a holdout set.
+[Bike recalls](https://emmabranch.github.io/bike-recall-surveillance/methods.html)
+
+**Agreement statistics.** Weighted kappa between two indices, and Bland-Altman limits of agreement between two measurements.
+[VCH climate equity](https://emmabranch.github.io/vch-climate-equity-profile/robustness.html) ·
+[Gravel geometry](https://emmabranch.github.io/gravel-geometry/epi.html)
+
+**Reference centiles (growth charts).** Quantile regression, the technique behind paediatric growth charts, used to describe how bikes change across sizes.
+[Gravel geometry](https://emmabranch.github.io/gravel-geometry/epi.html)
+
+**Automated quality control.** Standard QARTOD flags for ocean sensor data, and scripted checks in a REDCap pipeline.
+[Lightstation sea temperatures](https://emmabranch.github.io/bc-lightstation-qc/quality-control.html) ·
+[REDCap starter kit](https://emmabranch.github.io/redcap-starter-kit/how-it-works.html)
+
+**Validation against published figures.** Recomputing official numbers before relying on the pipeline.
+[REDCap starter kit](https://emmabranch.github.io/redcap-starter-kit/report/) ·
+[White Christmas](https://emmabranch.github.io/bc-white-christmas/methods.html) ·
+[Scotland's seas](https://emmabranch.github.io/scotland-seas-indicators/methods.html) ·
+[Fish stock status](https://emmabranch.github.io/bc-fish-stock-status/methods.html)
+
+## Robustness
+
+**Sensitivity analyses.** Repeating the analysis under different reasonable choices: definitions, thresholds, weights, and data cut-offs.
+[Bears](https://emmabranch.github.io/bc-bear-conflict/outcomes.html) ·
+[Wildfire](https://emmabranch.github.io/bc-wildfire-bigquery/analysis.html) ·
+[Fish stock status](https://emmabranch.github.io/bc-fish-stock-status/analysis.html) ·
+[Ontario claims](https://emmabranch.github.io/ontario-claims-caribou/analysis.html) ·
+[Cascadia](https://emmabranch.github.io/bc-cascadia-scenario/methods.html) ·
+[White Christmas](https://emmabranch.github.io/bc-white-christmas/methods.html) ·
+[Bike recalls](https://emmabranch.github.io/bike-recall-surveillance/signals.html) ·
+[Sasquatch](https://emmabranch.github.io/bc-sasquatch/methods.html) ·
+[VCH climate equity](https://emmabranch.github.io/vch-climate-equity-profile/robustness.html)
+
+**Multiple testing (false discovery rate).** Allowing for testing many areas at once.
+[VCH climate equity](https://emmabranch.github.io/vch-climate-equity-profile/robustness.html) ·
+[Cascadia](https://emmabranch.github.io/bc-cascadia-scenario/methods.html)

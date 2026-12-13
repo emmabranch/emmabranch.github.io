@@ -4,6 +4,7 @@ project:
   render:
     - index.qmd
     - detection-bias.qmd
+    - methods.qmd
   resources:
     - .nojekyll
     - images/
@@ -22,6 +23,8 @@ website:
         text: About me
       - href: detection-bias.qmd
         text: Writing
+      - href: methods.qmd
+        text: Methods
     right:
       - icon: github
         href: https://github.com/emmabranch
