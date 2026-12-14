@@ -1,5 +1,13 @@
 [
  {
+  "live": "https://emmabranch.github.io/bc-avalanche-deaths/",
+  "img": "bc-avalanche-deaths.png",
+  "title": "Danger rated: avalanche deaths in BC",
+  "blurb": "Fatal avalanches in BC compared with the forecast danger rating, 2011/12 to 2025/26: rates and rate ratios by danger level, who, doing what, and where, from Avalanche Canada data.",
+  "tools": "R · Quarto · Plotly · Observable JS",
+  "code": "https://github.com/emmabranch/bc-avalanche-deaths"
+ },
+ {
   "live": "https://emmabranch.github.io/bc-white-christmas/",
   "img": "bc-white-christmas.png",
   "title": "Will it be a white Christmas?",
