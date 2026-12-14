@@ -1,5 +1,13 @@
 [
  {
+  "live": "https://emmabranch.github.io/canada-life-expectancy/",
+  "img": "canada-life-expectancy.png",
+  "title": "Where the years went",
+  "blurb": "Life expectancy at birth in Canada was 82.2 years in 2019 and 82.2 again in 2024; this project breaks the changes since 2019 down by cause of death and by age, with a What if? calculator and a personal life table.",
+  "tools": "R · Quarto · Observable Plot",
+  "code": "https://github.com/emmabranch/canada-life-expectancy"
+ },
+ {
   "live": "https://emmabranch.github.io/canada-measles-clock/",
   "img": "canada-measles-clock.png",
   "title": "Measles in Canada",
