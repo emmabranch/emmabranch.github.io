@@ -1,5 +1,13 @@
 [
  {
+  "live": "https://emmabranch.github.io/canada-measles-clock/",
+  "img": "canada-measles-clock.png",
+  "title": "Measles in Canada",
+  "blurb": "Canada's 2024 to 2026 measles outbreak and the 12-month clock to regain elimination status, from PHAC surveillance data.",
+  "tools": "R · Quarto · JavaScript · GitHub Actions",
+  "code": "https://github.com/emmabranch/canada-measles-clock"
+ },
+ {
   "live": "https://emmabranch.github.io/bc-avalanche-deaths/",
   "img": "bc-avalanche-deaths.png",
   "title": "Danger rated: avalanche deaths in BC",
